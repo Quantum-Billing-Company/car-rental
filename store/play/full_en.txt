@@ -1,0 +1,54 @@
+Quantum Car Rental is a free app for car rental companies. It works fully offline: the fleet, renters, reservations, contracts and invoices stay in a database on your phone, tablet or PC, and one office PC can serve all your devices on the Wi-Fi. Arabic and English, for the screens and for every printout.
+
+FLEET
+• Plate, VIN, make, model, year, category, gearbox, seats, fuel and tank size
+• Daily, weekly and monthly prices, kilometres included per day, the price of an extra kilometre and the deposit
+• Insurance, registration and inspection expiry, and the next service, with a list of cars that need attention
+• Each car's contracts, days rented, revenue, maintenance and fines
+
+AVAILABILITY
+• A calendar of every car for two weeks to a month, by category
+• Tap a free day to rent that car, or a booked day to open its contract
+
+RENTERS
+• ID, iqama or passport, nationality, date of birth and driving licence with their expiry dates
+• Warnings for an expired licence, a renter under the minimum age or a blocked renter
+
+RESERVATIONS AND CONTRACTS
+• A reservation holds the car; an overlapping booking of the same car is refused
+• Second driver, branches, discount, deposit, advance payment and extras such as insurance, child seat, GPS and delivery
+• Check-out with the odometer, fuel in eighths, a damage map, the equipment check and photos
+• Extend a contract, and see what is due back today and what is overdue
+
+RETURN
+• Odometer, fuel, damage compared with the check-out, and photos
+• The price worked out from months, weeks and days, seasons, late hours, extra kilometres and missing fuel
+• The invoice from the contract, paid from the deposit, with the rest of the deposit returned
+
+PRINTING
+• A4 rental agreement with the condition, photos, your terms and signature lines
+• 80 mm or 58 mm thermal receipts with the logo, A4 tax invoices and customer statements
+• Direct printing to a network receipt printer, with the cash drawer
+
+FINES AND MAINTENANCE
+• Traffic fines matched to the renter who had the car, and charged to their account
+• Services, tyres, repairs and washes with their cost; open work keeps the car off the rental list
+
+SEVERAL DEVICES
+• Turn on the company server on the Windows PC
+• Desks and agents' phones connect by scanning a code and see the same fleet and contracts
+
+SAUDI ARABIA (ZATCA)
+• Tax invoices with the QR code
+• Phase 2 (Fatoora): sign and report each invoice, and a credit note when one is voided
+
+REPORTS
+• Contracts, revenue, fleet use and profit by car, fines, deposits, deliveries, staff, customers, sales, tax, expenses, purchases and balances, with PDF export
+
+ALSO
+• Deliveries, collections and transfers by driver, with WhatsApp messages for contracts, reservations, reminders and overdue cars
+• Staff with hours, salary and commission, purchases, expenses and suppliers
+• Backup and restore of the whole database to one file
+• No account, no ads, no tracking
+
+Need branches, accounting or more users? See Quantum Billing, from the same team.
