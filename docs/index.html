@@ -421,7 +421,7 @@ lb.addEventListener('touchend', e => {
 });
 
 
-const AVAIL = [];
+const AVAIL = ["ar-availability", "ar-check_out", "ar-contract", "ar-contracts", "ar-fleet", "ar-home", "ar-reports", "ar-return", "ar-vehicle", "en-availability", "en-check_out", "en-contract", "en-contracts", "en-fleet", "en-home", "en-reports", "en-return", "en-vehicle"];
 {
   const q = new URLSearchParams(location.search).get('lang');
   let saved = null; try { saved = localStorage.getItem('qlm_lang'); } catch (e) {}
