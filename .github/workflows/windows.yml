@@ -72,7 +72,7 @@ jobs:
         run: |
           $app = Join-Path $env:LOCALAPPDATA 'Programs\Quantum Car Rental'
           $data = Join-Path $env:APPDATA 'QuantumCarRental'
-          $key = 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\{8F5D54E1-A8AF-4DFF-8EB1-D3A3F64CF159}_is1'
+          $key = 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\{399BC2C0-EA2F-4458-9B02-B142465FFC84}_is1'
           function Install($exe) { Start-Process -FilePath $exe -ArgumentList '/VERYSILENT','/SUPPRESSMSGBOXES','/NORESTART' -Wait }
           function Snapshot { Get-ChildItem $data -File | ForEach-Object { "$($_.Name)=$((Get-FileHash $_.FullName).Hash)" } | Sort-Object }
 
